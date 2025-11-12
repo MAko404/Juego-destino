@@ -1,0 +1,163 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #18182a;
+}
+
+.background {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    background: #18182a;
+    overflow: hidden;
+}
+
+.background::before {
+    content: "";
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    left: 0;
+    top: 0;
+    z-index: 0;
+    pointer-events: none;
+    background: radial-gradient(circle, #fff2 2px, transparent 2px) repeat;
+    background-size: 40px 40px;
+    opacity: 0.2;
+}
+
+.container {
+    background: #23233a;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    width: 430px;
+    margin: 60px auto;
+    padding: 32px 24px;
+    position: relative;
+    z-index: 2;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.icon {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 12px auto;
+    background: linear-gradient(135deg, #ffd600 60%, #fff 100%);
+    border-radius: 50%;
+    display: block;
+}
+
+.prediccion-box {
+    background: #fff;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 16px #23233a22;
+}
+
+.prediccion-main {
+    background: #eafbe5;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    font-size: 1.1em;
+    color: #2e7d32;
+    border: 1.5px solid #b6e7b0;
+}
+
+.star {
+    width: 24px;
+    height: 24px;
+    background: #b6e7b0;
+    border-radius: 50%;
+    margin-right: 12px;
+    display: inline-block;
+}
+
+.info-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.info-box {
+    background: #f7f7ff;
+    border-radius: 8px;
+    flex: 1;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 1px 8px #23233a11;
+}
+
+.color-circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    margin: 8px auto;
+    border: 2px solid #bdbdfc;
+}
+
+.lucky-number {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.lucky-number h2 {
+    color: #7f53ac;
+    margin-bottom: 8px;
+}
+
+.number-circle {
+    width: 56px;
+    height: 56px;
+    background: linear-gradient(135deg, #6c63ff 60%, #fff 100%);
+    color: #fff;
+    font-size: 2em;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 8px auto;
+    box-shadow: 0 0 16px #6c63ff88;
+}
+
+.edad-box {
+    background: #f3f0ff;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 24px;
+    text-align: center;
+    color: #7f53ac;
+    font-size: 1em;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #6c63ff 0%, #7f53ac 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-top: 16px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.footer {
+    text-align: center;
+    color: #bdbdbd;
+    font-size: 0.95em;
+    margin-top: 16px;
+}

@@ -1,0 +1,95 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #18182a;
+}
+
+.background {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    background: #18182a;
+    overflow: hidden;
+}
+
+.background::before {
+    content: "";
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    left: 0;
+    top: 0;
+    z-index: 0;
+    pointer-events: none;
+    background: radial-gradient(circle, #fff2 2px, transparent 2px) repeat;
+    background-size: 40px 40px;
+    opacity: 0.2;
+}
+
+.container {
+    background: #23233a;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    width: 350px;
+    margin: 60px auto;
+    padding: 32px 24px;
+    position: relative;
+    z-index: 2;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.header>h1 {
+    color: #fff;
+    margin: 0;
+    font-size: 24px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 12px auto;
+    background: linear-gradient(135deg, #6c63ff 60%, #fff 100%);
+    border-radius: 50%;
+    display: block;
+}
+
+.form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+    background: #2e2e48;
+    color: #fff;
+    font-size: 16px;
+}
+
+.form input::placeholder {
+    color: #bdbdbd;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #6c63ff 0%, #7f53ac 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-top: 16px;
+    cursor: pointer;
+}
+
+.pelota {
+    width: 64px;
+    height: 64px;
+    margin: 24px auto 0 auto;
+    background: radial-gradient(circle at 60% 40%, #bdbdfc 60%, #6c63ff 100%);
+    border-radius: 50%;
+    box-shadow: 0 0 24px #6c63ff88;
+}

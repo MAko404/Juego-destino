@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Destino ha sido Revelado</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style2.css') }}">
+</head>
+<body>
+    <div class="background">
+        <div class="container">
+            <div class="header">
+                <div class="icon"></div>
+                <h1>Tu Destino ha sido Revelado</h1>
+                <p>Las estrellas han hablado, {{ nombre }}.</p>
+            </div>
+            <div class="prediccion-box">
+                <div class="prediccion-main">
+                    <div class="star"></div>
+                    <span>{{ mensaje_principal }}</span>
+                </div>
+                <div class="info-row">
+                    <div class="info-box">
+                        <h3>🌈 Tu Color</h3>
+                        <div class="color-circle" style="background:{{ color }};"></div>
+                        <p>Tu preferencia por el color <b>{{ color }}</b> revela tu afinidad con la <b>{{ mensaje_color }}</b>.</p>
+                    </div>
+                    <div class="info-box">
+                        <h3>🐾 Tu Animal</h3>
+                        <p>Tu conexión con el <b>{{ animal }}</b> simboliza tu naturaleza de <b>{{ mensaje_animal }}</b>.</p>
+                    </div>
+                </div>
+                <div class="lucky-number">
+                    <h2>Tu número de la suerte</h2>
+                    <div class="number-circle">{{ numero_suerte }}</div>
+                    <p>Este número te acompañará en momentos importantes.</p>
+                </div>
+                <div class="edad-box">
+                    <p>A tus <b>{{ edad }}</b> años, estás en un momento favorable para aprovechar nuevas oportunidades.</p>
+                </div>
+                <a href="/" class="btn">Consultar de nuevo</a>
+            </div>
+            <div class="footer">
+                Las estrellas te han hablado hoy: {{ nombre }}.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

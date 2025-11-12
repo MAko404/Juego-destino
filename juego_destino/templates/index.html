@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Juego del Destino</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="background">
+        <div class="container">
+            <div class="header">
+                <div class="logo"></div>    
+                <h1>El Juego del Destino</h1>
+                <p>Descubre qué te depara el futuro</p>
+            </div>
+            <form action="/" method="post" class="form">
+                <input type="text" name="nombre" placeholder="Tu nombre" required>
+                <input type="number" name="edad" placeholder="Tu edad" required>
+                <input type="text" name="color" placeholder="Tu color favorito (Ej. rojo, azul, verde...)" required>
+                <input type="text" name="animal" placeholder="Tu animal favorito (Ej. perro, gato, águila...)" required>
+                <button type="submit" class="btn">Revelar mi destino</button>
+            </form>
+            <div class="pelota"></div>
+        </div>
+    </div>
+</body>
+</html>
